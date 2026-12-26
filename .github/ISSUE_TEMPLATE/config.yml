@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question
+    url: https://github.com/schlummer13/archscript-examples/discussions/categories/q-a
+    about: How do I model this? Why does a rule complain? Ask in the public forum.
+  - name: Idea
+    url: https://github.com/schlummer13/archscript-examples/discussions/categories/ideas
+    about: Something ArchScript should be able to do.
+  - name: Security problem
+    url: https://archscript.dev/security/
+    about: Please do not open a public issue. Write to hello@archscript.dev instead.

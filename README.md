@@ -192,7 +192,9 @@ The full language reference is at
 
 Found a bug in the MCP integration or have an idea for a tool? Please
 [open an issue](../../issues). Feature requests for ArchScript itself are
-welcome too.
+welcome too, best in the
+[Discussions](https://github.com/schlummer13/archscript-examples/discussions). More models to try with Claude:
+[archscript-examples](https://github.com/schlummer13/archscript-examples).
 
 ## License
 
